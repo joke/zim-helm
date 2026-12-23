@@ -1,5 +1,22 @@
 # Changelog
 
+## [2.0.0](https://github.com/joke/zim-helm/compare/v1.2.2...v2.0.0) (2026-12-23)
+
+
+### ⚠ BREAKING CHANGES
+
+* the module now loads only if the tool is on PATH when the shell starts. Setups that rely on asdf with direnv, without asdf shims on PATH, no longer get completions or init scripts.
+
+### Features
+
+* remove the asdf fallback ([6a18e61](https://github.com/joke/zim-helm/commit/6a18e61f18e4a4d5bc4fb4880a24dffed7a30006))
+
+
+### Bug Fixes
+
+* regenerate cached files reliably ([10895b0](https://github.com/joke/zim-helm/commit/10895b082a419d0864865897e1882b7282f75a82))
+* skip dotfiles in the zsh hooks ([e1c182c](https://github.com/joke/zim-helm/commit/e1c182c4f353774c323eb8be5049106461ce40c8))
+
 ## [1.2.2](https://github.com/joke/zim-helm/compare/v1.2.1...v1.2.2) (2023-03-12)
 
 

@@ -1,7 +1,6 @@
-((${+commands[helm]} || ${+commands[asdf]} && ${+functions[_direnv_hook]})) && () {
+((${+commands[helm]})) && () {
 
-  local command=${commands[helm]:-"$(${commands[asdf]} which helm 2>/dev/null)"}
-  [[ -z $command ]] && return 1
+  local command=${commands[helm]}
 
   local compfile=$1/functions/_helm
   if [[ ! -e $compfile || $compfile -ot $command ]]; then
